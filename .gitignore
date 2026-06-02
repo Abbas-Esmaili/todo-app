@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# App data (personal task list)
+tasks.json
+
+# Editor
+.vscode/
